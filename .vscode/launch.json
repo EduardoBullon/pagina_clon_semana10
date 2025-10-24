@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter (Edge) - Debug",
+      "request": "launch",
+      "type": "dart",
+      "program": "${workspaceFolder}/lib/main.dart",
+      "deviceId": "edge",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Flutter (Edge) - Run (no debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "${workspaceFolder}/lib/main.dart",
+      "deviceId": "edge",
+      "noDebug": true,
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
